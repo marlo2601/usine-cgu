@@ -1,0 +1,26 @@
+POLITIQUE DE CONFIDENTIALITÉ ET SUPPRESSION DES DONNÉES — USINE VIDEO
+Dernière mise à jour : 16 décembre 2026
+
+1. Présentation de l'application
+« Usine video » est un outil personnel et interne utilisé exclusivement par son administrateur pour programmer, publier des vidéos (Reels) et consulter les statistiques de ses propres Pages Facebook via l'API Graph de Meta. Cette application n'est pas ouverte au public et ne propose aucun compte utilisateur tiers.
+
+2. Données consultées et utilisées
+Dans le cadre de son fonctionnement strictement interne, l'application utilise uniquement :
+- les identifiants techniques de connexion (jetons d'accès de Page Meta) générés par l'administrateur ;
+- les contenus vidéo, titres et descriptions publiés sur les Pages administrées ;
+- les statistiques agrégées de performance des publications et des Pages (vues, portée, durée de visionnage, interactions, nombre d'abonnés).
+
+Aucune donnée personnelle de visiteurs tiers, d'abonnés ou d'utilisateurs externes n'est collectée, vendue, cédée ou partagée avec des tiers.
+
+3. Conservation et sécurité des données
+Les jetons d'accès et les statistiques agrégées sont stockés uniquement en local sur le poste privé de l'administrateur. Aucune donnée n'est transférée vers des serveurs externes autres que les API officielles de Meta.
+
+4. Suppression des données (Data Deletion Instructions)
+L'administrateur (ou toute personne concernée) peut révoquer l'accès de l'application et supprimer les données associées à tout moment :
+- Depuis Facebook : Paramètres et confidentialité > Paramètres > Intégrations professionnelles > sélectionner « Usine video » > Supprimer.
+- Depuis l'application locale : cliquer sur « Déconnecter » dans les réglages Facebook pour effacer immédiatement les jetons enregistrés.
+- Par demande directe : envoyer un e-mail à [ton-email@domaine.com] en précisant l'objet « Suppression de données — Usine video ». Toute demande est traitée sous 48 heures.
+
+5. Contact
+Responsable de l'application : Les Chroniques du Corbeau
+E-mail : mralo2601@gmail.com
